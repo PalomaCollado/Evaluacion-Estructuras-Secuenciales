@@ -1,20 +1,18 @@
 # Evaluación – Estructuras Secuenciales
 
-**Asignatura:** Programación  
-**Curso:** 2.º Bachillerato B
+* **Asignatura:** Programación
+* **Curso:** 2.º Bachillerato B
+* **Autora:** Paloma Collado
 
 ## Descripción del proyecto
-
 Este repositorio contiene la realización de los ejercicios correspondientes a la evaluación de Estructuras Secuenciales.
 
 ## Contenido
-
-- **Ejercicios_Python:** contiene los 20 ejercicios realizados en Python.
-- **Documentación:** contiene los documentos de apoyo de la actividad.
-- **Entrega ZIP:** contiene los ejercicios agrupados para su entrega.
+* **Ejercicios_Python:** contiene los 20 ejercicios realizados en Python (`ejercicio 1.py` a `ejercicio 20.py`).
+* **Documentacion:** contiene los documentos de apoyo de la actividad.
+* **Entrega_ZIP:** contiene el archivo ZIP con los ejercicios agrupados para su entrega.
 
 ## Estructura del repositorio
-```text
 Evaluacion-Estructuras-Secuenciales/
 ├── Ejercicios_Python/
 ├── Documentacion/
@@ -22,11 +20,6 @@ Evaluacion-Estructuras-Secuenciales/
 └── README.md
 
 ## Herramientas utilizadas
-
-- Python
-- PyCharm
-- GitHub
-
-## Autor
-
-Paloma Collado
+* Python
+* PyCharm
+* GitHub
